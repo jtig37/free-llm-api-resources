@@ -210,7 +210,7 @@ This lists various services that provide free access or credits towards API-base
             <td>Jamba/Jurrasic-2</td>
         </tr>
         <tr>
-            <td><a href="https://nlpcloud.com/home">NLP Cloud</a></td>
+            <td><a href="https://opencsg.com">OpenCSG</a></td><td>CNY 30 TOKEN voucher + 1 month CSGLite (regular CNY 39) on register + real-name verification; extra CNY 20 TOKEN voucher for hackathon signup 2026/12/3-2027/1/8; invite CNY 20/person; vouchers valid 3 months (one-time signup/trial credits)</td><td>Real-name verification; no card required; <a href="https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a?invite=v84b8CJE4j2TOlDCwRnC4Q">claim link</a>; API https://opencsg.com/aigateway/v1</td><td>Various models incl. deepseek-v4.1-flash-1017</td></tr><tr><td><a href="https://nlpcloud.com/home">NLP Cloud</a></td>
             <td>$15</td>
             <td>Phone number verification</td>
             <td>Various open models</td>
